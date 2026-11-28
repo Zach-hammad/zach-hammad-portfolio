@@ -15,37 +15,26 @@ export interface ResumeProject {
 
 export const resume = {
   name: "Zacharia Hammad",
-  title: "Software Engineer | AI Products & Developer Tools",
+  title: "Systems Engineer | From Fragmented Data to Working Systems",
   summary:
-    "Software engineer building AI products and developer tools in Python, TypeScript, and Rust, with experience in computer vision, voice agents, and graph-backed applications.",
+    "Systems engineer who models the as-is system from fragmented data, then translates customer and stakeholder needs into measurable requirements and executes the plan to deliver the to-be system.",
   details: ["Washington, DC Area", contact.email],
   skillGroups: [
     {
-      label: "Languages",
-      items: ["Python", "TypeScript", "JavaScript", "Rust", "SQL", "Tcl"],
+      label: "Systems Methods",
+      items: ["as-is gap analysis", "data modeling (BESSER)", "data verification"],
     },
     {
-      label: "Frameworks and APIs",
-      items: [
-        "React",
-        "Next.js",
-        "FastAPI",
-        "LLM APIs",
-        "VAPI",
-        "OpenAI Realtime",
-      ],
+      label: "Analysis & Languages",
+      items: ["Python", "MATLAB", "SQL", "C", "C++", "Rust"],
     },
     {
-      label: "Data and ML",
-      items: [
-        "PostgreSQL",
-        "Neo4j",
-        "Kafka",
-        "YOLO",
-        "ONNX",
-        "NVIDIA DeepStream",
-        "MLflow",
-      ],
+      label: "Platforms & Data",
+      items: ["SolarWinds", "SQL Server", "PostgreSQL", "Neo4j", "Kafka"],
+    },
+    {
+      label: "ML & Inference",
+      items: ["YOLO", "ONNX", "NVIDIA DeepStream", "MLflow"],
     },
   ],
   experience: [
@@ -54,11 +43,11 @@ export const resume = {
       organization: "Visionary Solutions",
       period: "Aug 2025 - Present",
       bullets: [
-        "Owned computer-vision product development across data sourcing, labeling, model training, and the user-facing application.",
-        "Implemented shared TypeScript tool execution for VAPI and OpenAI Realtime voice agents, tying actions to verified caller identities.",
-        "Built Neo4j identity matching and conversation context with access controls for AI applications.",
-        "Developed YOLO/ONNX training and release tooling with MLflow tracking, evaluation, and model promotion and rollback; integrated NVIDIA DeepStream inference.",
-        "Implemented event delivery between services using PostgreSQL and Kafka.",
+        "Modeled the as-is SolarWinds and SQL Server system from fragmented data, traced missing readings, and documented gaps in system responsibilities.",
+        "Organized a cross-team working group and stakeholder questionnaire to gather needs for the to-be SolarWinds system from IT, Networking, the NOC, and project management.",
+        "Translating those needs into a work plan and measurable functional and technical requirements, such as data retention, polling rates, and where in the network to measure.",
+        "Built Scout's memory system on a Neo4j knowledge graph, giving the dealership voice agent context from each caller's previous calls, website usage, and chats so every call starts with a warm welcome; deployed to dealerships.",
+        "Owned a computer vision product from data sourcing and labeling through YOLO/ONNX model training, MLflow-tracked releases with promotion and rollback, and NVIDIA DeepStream inference to a user-facing app; demoed to stakeholders.",
       ],
     },
     {
@@ -66,7 +55,7 @@ export const resume = {
       organization: "PECO / Exelon",
       period: "Sep 2023 - Mar 2024",
       bullets: [
-        "Automated drone reports with Python and APIs, reducing preparation time from two hours to under 30 minutes.",
+        "Merged fragmented flight data from DJI, Skydio, and Autel drones into one automated Python report, reducing preparation time from two hours to under 30 minutes.",
       ],
     },
     {
@@ -74,7 +63,7 @@ export const resume = {
       organization: "NAVSEA",
       period: "Sep 2022 - Mar 2023",
       bullets: [
-        "Improved submarine simulation algorithms and sensor models; documented gas-sensor workflows.",
+        "Helped build a test and evaluation chamber simulating submarine pressure and air gases, running experiments to determine the best portable gas sensor for the Navy fleet.",
       ],
     },
     {
@@ -82,33 +71,26 @@ export const resume = {
       organization: "Saint-Gobain",
       period: "Sep 2021 - Mar 2022",
       bullets: [
-        "Analyzed materials experiments with Python, MATLAB, and statistics to identify process improvements.",
+        "Analyzed materials experiments with Python, MATLAB, and statistics to evaluate a coating dosage space, identifying an alternative process with a potential 50% savings.",
       ],
     },
   ] satisfies ResumeExperience[],
   projects: [
     {
-      name: "RepoToire",
-      stack: "Rust and Quint",
-      description:
-        "Developed a Rust runtime prototype for AI coding agents with validated execution plans, staged execution, bounded retries, and Quint-to-Rust conformance tests.",
-    },
-    {
       name: "ML Pothole Detection System",
       stack: "Drexel Senior Design",
       description:
-        "Developed YOLO edge inference with GPS-tagged capture, backend APIs, PostgreSQL, and a geospatial dashboard for a Drexel Senior Design Championship-winning team project.",
+        "Designed and integrated an end-to-end pothole detection system, from edge-device YOLO inference and GPS-tagged capture to a PostgreSQL backend and geospatial dashboard; Drexel Senior Design Championship winner.",
     },
     {
-      name: "ASIC Design Optimization",
-      stack: "Drexel Course Project",
+      name: "RISC-V CPU",
+      stack: "Drexel Coursework",
       description:
-        "Adapted Tcl scripts for Synopsys design flows in a two-person course project, comparing timing and area across five benchmark circuits using SkyWater and ASAP7 libraries.",
+        "Implemented a RISC-V CPU in C, evolving it from single-cycle to fully pipelined with branch prediction, cache management, and out-of-order execution.",
     },
   ] satisfies ResumeProject[],
   education: {
     school: "Drexel University",
-    period: "Jun 2025",
     degree: "B.S. Computer Engineering",
     minor: "Minor in Data Science",
     gpa: "3.69",

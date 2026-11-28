@@ -9,4 +9,10 @@ export const site = {
     height: 630,
     alt: "Zacharia Hammad — Software engineer. AI products, runtime systems, and computer architecture.",
   },
+  resumeSocialImage: {
+    url: "/images/resume-social-card.png",
+    width: 1200,
+    height: 630,
+    alt: "Zacharia Hammad — Systems engineer. Requirements, system modeling, and integration.",
+  },
 } as const;

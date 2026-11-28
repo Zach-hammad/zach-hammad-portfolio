@@ -8,22 +8,24 @@ import { resume } from "@/data/resume";
 import { site } from "@/data/site";
 import ProfileSchema from "@/components/ProfileSchema";
 
+const pageTitle = `${resume.name} Résumé | Systems Engineer`;
+
 export const metadata: Metadata = {
-  title: "Zacharia Hammad Résumé | Software Engineer, AI Products",
+  title: pageTitle,
   description: resume.summary,
   alternates: { canonical: "/resume" },
   openGraph: {
-    title: "Zacharia Hammad Résumé | Software Engineer, AI Products",
+    title: pageTitle,
     description: resume.summary,
     url: "/resume",
     type: "profile",
-    images: [site.socialImage],
+    images: [site.resumeSocialImage],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Zacharia Hammad Résumé | Software Engineer, AI Products",
+    title: pageTitle,
     description: resume.summary,
-    images: [site.socialImage],
+    images: [site.resumeSocialImage],
   },
 };
 
@@ -140,7 +142,6 @@ export default function ResumePage() {
                       <h3>{resume.education.school}</h3>
                       <p className="resume-role">{resume.education.degree}</p>
                     </div>
-                    <p className="resume-period">{resume.education.period}</p>
                   </header>
                   <p>
                     {resume.education.minor} · GPA {resume.education.gpa}
